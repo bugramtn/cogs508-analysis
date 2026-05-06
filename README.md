@@ -1,29 +1,41 @@
-# Stroop - measuring reaction times to incongruent stimuli
+Stroop + N-back: A Dual-Task Cognitive Experiment
 
-These files are maintained by the Open Science Tools team.
+This experiment is a combined paradigm designed to investigate the interaction between selective attention (Stroop Task) and working memory (N-back Task). This project was developed as part of the COGS 508 coursework.
 
-## The experiment
+The Experiment
 
-In this task subjects must report the colour of the letters spelling each word, but letters themselves also spell a colour name and this may be the
-same or different to the colour of the letters. Stroop (1935) reports that reaction times are slower the letters spell a colour that is incongruent
-with the colour of the letters, indicating a compulsory automated reading of the word.
+In this integrated task, participants manage two cognitive processes simultaneously:
 
-## Analysing your data
+Stroop Component: Participants report the color of the text for various color names. Trials include congruent conditions (e.g., "RED" written in red) and incongruent conditions (e.g., "BLUE" written in green).
 
-After you run the study, look in the data/ folder next to where the experiment was saved. There will be an xlsx file there that can be opened
-with Microsoft Excel or similar spreadsheet package. Each row represents one condition (trial type) and each column is one variable of your experiment
-or type of data collected.
+N-back Component: Participants must perform a memory task interleaved with the Stroop trials. This requires maintaining and updating a mental record of previous stimuli while resolving Stroop interference.
 
-Take the average of the resp.mean_rt column for the 3 congruent conditions and compare them with the 3 incongruent conditions. In most cases the
-incongruent conditions will have larger reactions times.
+Stimuli and Logic
+File: stroop_n-back.psyexp
 
-## Notes
+Stimuli: Task conditions and word/color mappings are defined in trialTypes.xlsx.
 
-This version of the Stroop effect is a very simple experiment, good for explaining how the PsychoPy Builder interface works with minimal clutter.
-You could (as a challenge) add practice trials and feedback if you liked...?!
+Platform: Optimized for online data collection via Pavlovia using PsychoJS.
 
-## References
+Analysing Your Data
+After the experiment, data is saved in .csv format. Key analysis variables include:
+
+Stroop Interference: Compare reaction times (rt) for incongruent vs. congruent trials.
+
+Memory Accuracy: Track correct identifications within the N-back sequences.
+
+Dual-Task Cost: Analyze the effect of N-back memory load on the magnitude of the Stroop effect.
+
+Attribution
+
+This experiment was adapted from the original Stroop demonstration project maintained by the Open Science Tools team.
+
+Original Repository: https://gitlab.pavlovia.org/demos/stroop
+
+Original Optimization: SLM (2022-01-20)
+
+References
 
 Stroop, J. R. (1935). Studies of interference in serial verbal reactions. Journal of Experimental Psychology, 18(6), 643-662.
 
-Online optimisation by SLM (2022-01-20)
+Kirchner, W. K. (1958). Age differences in short-term retention of rapidly changing information. Journal of Experimental Psychology.
